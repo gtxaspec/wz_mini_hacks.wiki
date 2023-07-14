@@ -378,7 +378,7 @@ Stop the camera from dropping the frame rate during nightvision.
 
 ---
 
-### WiFi Drivers (ADVANCED!!!):
+### WiFi Drivers
  **Disable only if you know what you are doing.**
  
 ```
