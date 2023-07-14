@@ -4,7 +4,7 @@ From the command prompt via ssh or serial console, you may type `wz_mini_edit.sh
 
 ---
 
-### Wireguard:
+### Wireguard
 *Support is available as a kernel module*
 
 ```
@@ -31,7 +31,7 @@ To retrieve the public key that you'll need to add the peer to your wireguard en
 
 ---
 
-### Disable automatic firmware updates:
+### Disable automatic firmware updates
 
 ```
 DISABLE_FW_UPGRADE="true"
@@ -64,7 +64,7 @@ The next time you boot your camera, make sure your USB Ethernet Adapter is conne
 
 ---
 
-### Network Interface Bonding:
+### Network Interface Bonding
 
 ```
 BONDING_ENABLED="false"
@@ -104,7 +104,7 @@ Specifies the time, in milliseconds, to wait before enabling a slave after a lin
 
 ---
 
-### USB Direct:
+### USB Direct
 
 ```
 ENABLE_USB_DIRECT="true"
@@ -118,7 +118,7 @@ Note: In my testing, the micro-usb cables included with the various cameras do n
 
 ---
 
-### Remote Accessories:
+### Remote Accessories
 
 When USB Direct connectivity is enabled, the camera will be unable to communicate with accessories.  To enable remote usb accessory support, enable the following variable and set the IP Address of the host as follows:
 
@@ -140,7 +140,7 @@ Change ```/dev/ttyUSB0``` to whatever path your accessory enumerated to if neces
 
 ---
 
-### USB Mass Storage Support:
+### USB Mass Storage Support
 
 ```
 ENABLE_USB_STORAGE="true"
@@ -153,7 +153,7 @@ ENABLE_EXT4="true"
 
 ---
 
-**CIFS is now supported**.
+### CIFA / Samba
 
 ```
 ENABLE_CIFS="true"
@@ -161,7 +161,7 @@ ENABLE_CIFS="true"
 
 ---
 
-### iptables:
+### iptables
 *ipv4 and ipv6 available*
 
 ```
@@ -198,7 +198,8 @@ VIDEO_1 = 360p stream
 
 ---
 
-### RTSP streaming:
+### RTSP streaming
+
 The RTSP server supports up to two video streams provided by the camera, 1080p/360p (1296p/480p for the DB3 [DoorBell3]).  You can choose to enable a single stream of your choice (HI or LOW), or both.  Audio is also available.  If you do not have `RTSP_AUTH_DISABLE="true"` **MAKE SURE TO SET** your login credentials!
 #### NOTES
 - V2 and V3 endpoints are not the same!
@@ -235,7 +236,7 @@ Huge credit to @mnakada for his libcallback library: [https://github.com/mnakada
 
 ---
 
-### go2rtc streaming server:
+### go2rtc streaming server
 #### EXPERIMENTAL:
 
 Included go2rtc streaming server by @AlexxIT.  Thank You!
@@ -262,7 +263,7 @@ go2rtc WebUI is located at `http://<camera_ip>:1984`
 
 ---
 
-### mp4_write:
+### mp4_write
 
 ```
 ENABLE_MP4_WRITE="true"
@@ -285,7 +286,7 @@ WEB_CAM_FPS_RATE="25"
 
 ---
 
-### Run a custom script:
+### Run a custom script
 
 ```
 CUSTOM_SCRIPT_PATH=""
@@ -295,7 +296,7 @@ CUSTOM_SCRIPT_PATH=""
 
 ---
 
-### RTMP Streaming:
+### RTMP Streaming
 
 ```
 RTMP_STREAM_ENABLED="true"
@@ -311,7 +312,8 @@ Live stream DIRECTLY from the camera's local RTSP server to: `youtube` / `twitch
 
 ---
 
-### IMP_CONTROL:
+### IMP_CONTROL
+
 **Only available when RTSP server is enabled, values are reset to default upon reboot.**
 Tune various audio and video parameters supported by IMP.
 
@@ -368,7 +370,7 @@ exposure value support
 
 ---
 
-### FPS Drop during NightVision:
+### Disable Night Vision FPS Drop
 ```
 NIGHT_DROP_DISABLE="true"
 ```
@@ -388,7 +390,7 @@ ENABLE_ATBM603X_DRIVER="true"
 **Enabled by default.**  These options control the WiFi Drivers.  V2/V3 use the 8189fs.ko driver, and certain v3 models and all currently shipping pan v2 models use the atbm603x driver.  These are required for operation of wz_mini, and disabling these will lead to a system crash, due to an updated kernel.  This change was required to support full iptables and connection tracking operation, since they are not supported on the really outdated factory drivers.  My testing shows better stability and performance.
 
 ---
-### Disable Motor Controls:
+### Disable Motor Controls
 ```
 DISABLE_MOTOR="true"
 ```
@@ -397,7 +399,7 @@ Disable the movement capability on motorized devices.  You will no longer be abl
 
 ---
 
-### File System Check/Repair:
+### File System Check/Repair
 ```
 ENABLE_FSCK_ON_BOOT="true"
 ```
@@ -406,7 +408,7 @@ run fsck.vfat on boot.  This runs fsck.vfat, the FAT disk repair utility on the 
 
 ---
 
-### Car Driver:
+### Car Driver
 ```
 ENABLE_CAR_DRIVER="true"
 ```
@@ -429,7 +431,7 @@ ENABLE_LOCAL_DNS="true"
 Enables `dnsmasq`, a lightweight, local, caching DNS server on the camera.  Fixes potential DNS flooding on the local network.  Upstream DNS servers may be specified in `wz_mini/etc/resolv.dnsmasq`
 
 ---
-### Web Server:
+### Web Server
 ```
 WEB_SERVER_ENABLED="true"
 WEB_SERVER_AUTH="true"
@@ -451,7 +453,7 @@ This adds access controls limiting which parts of the web server are exposed.
  * jpeg = jpeg.cgi
 ---
 
- ### SYSLOG:
+ ### SYSLOG
 ```
 ENABLE_SYSLOG_SAVE="true"
 ```
