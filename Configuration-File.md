@@ -252,13 +252,13 @@ GO2RTC_LOW_RES_ENABLE_AUDIO="true"
 
 go2rtc supports:
 
-*WebRTC
-*HLS
-*RTMP
-*RTSP [frigate supported]
-*MP4 Streaming
-*Web Torrent
-*and more
+*WebRTC  
+*HLS  
+*RTMP  
+*RTSP [frigate supported]  
+*MP4 Streaming  
+*Web Torrent  
+*and more  
 
 *Supported audio: libopus & aac
 
