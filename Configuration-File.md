@@ -297,7 +297,7 @@ WEB_CAM_FPS_RATE="25"
 CUSTOM_SCRIPT_PATH=""
 ```
 
-**Note:** any executable files placed in `wz_mini/etc/rc.local.d` will be automatically run at boot time, irregardless of the custom script variable specified in the configuration.
+**Note:** any executable files placed in `/opt/wz_mini/etc/rc.local.d` will be automatically run at boot time, irregardless of the custom script variable specified in the configuration.
 
 ---
 
@@ -377,7 +377,7 @@ Loads the appropriate driver for the car to function.  On devices other than a V
 ENABLE_LOCAL_DNS="true"
 ```
 
-Enables `dnsmasq`, a lightweight, local, caching DNS server on the camera.  Fixes potential DNS flooding on the local network.  Upstream DNS servers may be specified in `wz_mini/etc/resolv.dnsmasq`
+Enables `dnsmasq`, a lightweight, local, caching DNS server on the camera.  Fixes potential DNS flooding on the local network.  Upstream DNS servers may be specified in `/opt/wz_mini/etc/resolv.dnsmasq`
 
 ---
 ### Web Server
@@ -415,7 +415,7 @@ Save the syslog to the `logs/` directory
 ENABLE_CRONTAB="true"
 ```
 
-Enable crontab.  Located at `wz_mini/etc/cron/root`
+Enable crontab.  Located at `/opt/wz_mini/etc/cron/root`
 
 ---
 ### Self-Hosted / Isolated Mode
