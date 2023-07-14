@@ -1,3 +1,5 @@
+You may use the `cmd aplay` command to play audio through the device speaker.
+
 ### Audio Files
 
 Play .wav audio files using `cmd aplay \<path-to-file\> \<vol\>` command.  
