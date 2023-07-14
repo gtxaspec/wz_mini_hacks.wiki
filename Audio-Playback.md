@@ -12,6 +12,8 @@ Supported .wav files may be generated using ffmpeg as well:
 
 ### Streaming Audio
 
+You can play streaming audio from an online radio station by running the following commands:
+
 `mkfifo /opt/wz_mini/tmp/stream`
 
 v2 cam:
