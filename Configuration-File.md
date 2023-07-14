@@ -237,7 +237,6 @@ Huge credit to @mnakada for his libcallback library: [https://github.com/mnakada
 ---
 
 ### go2rtc streaming server
-#### EXPERIMENTAL:
 
 Included go2rtc streaming server by @AlexxIT.  Thank You!
 
