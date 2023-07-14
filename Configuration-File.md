@@ -43,7 +43,7 @@ When a firmware update is initiated, due to a bootloader issue (bug?), we interc
 
 ---
 
-### USB Ethernet Adapter:
+### USB Ethernet Adapter
 
 ```
 ENABLE_USB_ETH="true"
