@@ -13,7 +13,7 @@ Using this project can potentially expose your device to the open internet depen
 
 * No hardware modifications needed to the device!
 * Easy uninstall, just remove files from micro-sd card, or don't use a micro-sd card at all!
-* Compatability is not guaranteed with really old firmware versions!
+* Compatibility is not guaranteed with really old firmware versions!
 * Update to the latest stable or beta firmware, this mod should still work! (most features!)
 * Block remote or app initiated firmware updates
 * DNS Spoofing or Telnet mod are *not* required prior to installation
@@ -32,7 +32,7 @@ Using this project can potentially expose your device to the open internet depen
   * CDC-Ether Based Adapters
 * USB Mass storage enabled, mount USB SSD/HDD/flash drives
 * Play audio to the camera speaker from files or streaming audio!
-* WebCam Mode - Use your camera as a spare UVC USB Web Camera on your PC or AndroidTV!
+* Web Cam Mode - Use your camera as a spare UVC USB Web Camera on your PC or AndroidTV!
 * Custom boot script support included
 
 ## How you can help!
