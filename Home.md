@@ -6,43 +6,37 @@ Run whatever firmware you want on your camera and have root access to the device
 **Do not contact any manufacturer for information or support, they will not be able to assist or advise you!**
 
 ## Important matters related to security
+
 Using this project can potentially expose your device to the open internet depending on the configuration of your network.  You alone are responsible for the configuration and security of your network, make sure you are aware of the risks involved before using.
 
 ## Features
 
-* No modification is done to the device filesystem. **_Zero!_** (T31 only)
-* Custom kernel loads all required files from micro-sd card at boot time
+* No hardware modifications needed to the device!
 * Easy uninstall, just remove files from micro-sd card, or don't use a micro-sd card at all!
-* Works on ANY firmware release up to 4.36.9.139 (DO NOT UPGRADE BEYOND THIS FW IF YOU WANT RTSP or any `cmd` FEATURES!)
-  * Compatability is not guaranteed with really old firmware versions!
-  * Update to the latest stable or beta firmware, this mod should still work! (most features!)
-  * Block remote or app initiated firmware updates
-  * DNS Spoofing or Telnet mod are *not* required prior to installation
-* Wireguard and IPv6 support enabled
+* Compatability is not guaranteed with really old firmware versions!
+* Update to the latest stable or beta firmware, this mod should still work! (most features!)
+* Block remote or app initiated firmware updates
+* DNS Spoofing or Telnet mod are *not* required prior to installation
+* RTSP Streaming Support:
+  * v4l2rtspserver
+  * go2rtc
+* RTMP Streaming - Stream live video from the camera to your favorite service, youtube, twitch, or facebook live.
+* Networking: 
+  * Wireguard, IPv6, CIFS/Samba and iptables support enabled
+  * Tether your camera directly to android phones using USB via RNDIS support
+  * USB gadget support, connect the camera directly to a supported router to get an internet connection, no USB Ethernet Adapter required, using USB CDC_NCM.
 * Supports the following USB Ethernet adapters: 
   * ASIX AX88xxx Based USB 2.0 Ethernet Adapters
   * ASIX AX88179/178A USB 3.0/2.0 to Gigabit Ethernet
   * Realtek RTL8152 Based USB 2.0 Ethernet Adapters
   * CDC-Ether Based Adapters
-* USB gadget support, connect the camera directly to a supported router to get an internet connection, no USB Ethernet Adapter required, using USB CDC_NCM.
-* Custom script support included
-* RTSP Server included, stream video and or audio over LAN
-* Tether your camera directly to android phones using USB via RNDIS support
 * USB Mass storage enabled, mount USB SSD/HDD/flash drives
-* CIFS Supported
-* iptables included
-* Play .wav audio files using "cmd aplay \<path-to-file\> \<vol\>" command.  Supported .wav files may be generated using ffmpeg as well::
- ```
- ffmpeg -i in.wav -acodec pcm_s16le -ac 1 -ar 16000 out.wav
- ```
+* Play audio to the camera speaker from files or streaming audio!
 * WebCam Mode - Use your camera as a spare UVC USB Web Camera on your PC or AndroidTV!
-* RTMP Streaming - Stream live video from the camera to your favorite service, youtube, twitch, or facebook live.
-
-## Coming Soon
-* onvif - maybe
-* overlayfs support - maybe
+* Custom boot script support included
 
 ## How you can help!
+
 * Vertical Tilt on the PANv2 doesn't work properly.  Only does this on the modified kernel.  Need investigation why this happens.
 
 ## Why?
@@ -58,6 +52,7 @@ Using this project can potentially expose your device to the open internet depen
 * Higher class Micro-SD cards will ensure better performance
 
 ## What Works / What Doesn't Work
+
 * Everything works except:
 
   1. PAN v2:
@@ -135,6 +130,7 @@ Build your own!!
 [https://github.com/mnakada/atomcam_tools](https://github.com/mnakada/atomcam_tools) has a great repo with docker images which include kernel sources, config, and a whole bunch of other stuff.  Check it out.
 
 ## WARNING
+
 ```
 AS WITH ANY UNSUPPORTED SYSTEM MODIFICATIONS, USING THIS MAY LEAD TO A DEVICE BRICK
 IF YOU DON'T KNOW WHAT YOU ARE DOING ( HAVEN'T BRICKED MY DEVICE YET! ) PLEASE
@@ -145,6 +141,7 @@ DO NOT USE THIS SOFTWARE IF YOU ARE NOT CONFIDENT IN RESTORING YOUR DEVICE FROM 
 ```
 
 ## Contributing
+
 Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
 
 ## Thank You
