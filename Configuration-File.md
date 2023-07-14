@@ -1,4 +1,6 @@
-Edit `wz_mini.conf`, this is stored on the micro sd card inside the wz_mini folder, and loads the configuration variables when the camera boots.  You can change the hostname of the camera, add a path to a script to mount NFS, add ping commands, anything you like.  
+Edit the file `wz_mini.conf` using linux ONLY.  Do not edit on Windows unless you use an appropriate editor.
+
+Located at `/opt/wz_mini/wz_mini.conf`, wz_mini loads the configuration variables when the camera boots.  You can change the hostname of the camera, add a path to a script to mount NFS, add ping commands, anything you like.  
 
 From the command prompt via ssh or serial console, you may type `wz_mini_edit.sh` to edit the file directly.
 
