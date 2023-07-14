@@ -12,3 +12,7 @@ It will backup `wz_mini.conf`, any files stored in `wz_mini/etc/configs`, ssh ke
 If there are any line differences between the old `wz_mini.conf` and the new release, the script will preserve the current config in place.  
 
 The latest version of the config file is always located on the system, at `/opt/wz_mini/etc/wz_mini.conf.dist` after upgrading.
+
+### Manual Updates
+
+TBD
