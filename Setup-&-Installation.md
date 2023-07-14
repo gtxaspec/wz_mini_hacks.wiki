@@ -8,12 +8,12 @@
 ## Installation v3/PANv2
 
 1. Turn off the camera
-2. Insert the micro sd memory card into the camera
+2. Insert the micro sd memory card into the cameraInstallation & Setup
 3. Turn on the camera
 4. The camera will proceed to boot, then you may connect via the IP address of your device using SSH, port 22.  The username is root.  It may take a few minutes for the device to finish booting and connect to Wi-Fi, then launch the SSH server.  Be patient.
 5. You may also login via the serial console, password is WYom2020
 
-## Setup v2/PanV1-
+## Setup v2/PanV1
 
 1. `git clone` the repo or download the repo zip and unzip
 2. Open a terminal and `cd` into the `v2_install` folder
