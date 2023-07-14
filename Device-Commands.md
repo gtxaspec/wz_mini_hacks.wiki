@@ -1,3 +1,9 @@
+### wz_mini_edit.sh
+
+Edit the wz_mini.conf file using nano directly.
+
+`wz_mini_edit.sh`
+
 ### cmd
 
 ```
