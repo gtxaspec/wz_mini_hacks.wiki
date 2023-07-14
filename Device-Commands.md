@@ -23,7 +23,7 @@ timelapse <file> <interval> <count>
 Tune various audio and video parameters supported by IMP.
 
 `cmd imp_control <command> <value>`
-IMP_CONTROL
+
 | function name  | Value | Description |
 | ------------- | ------------- | ----------- |
 | __AUDIO__|
@@ -63,12 +63,3 @@ IMP_CONTROL
 | tune_dps | 50 to 150 | Set DPC intensity (v2 only) |
 
 tune_dgain: 0 means 1x, 32 means 2x, and so on 
-
-need help:
-change framerate dynamically up to 30fps
-change audio hz frequency dynamically up to 44100
-change audio format from g711
-move OSD to user specified region
-white balance adjustment
-enable wide dynamic range support
-exposure value support
