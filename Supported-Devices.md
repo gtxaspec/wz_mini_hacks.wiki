@@ -1,3 +1,4 @@
+wz_mini currently supports the following devices:
 
 Camera | Model | wz_mini Support?
 -- | -- | --
