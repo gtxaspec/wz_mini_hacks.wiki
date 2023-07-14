@@ -17,13 +17,13 @@ mp4write <on/off> (t31 only)
 timelapse <file> <interval> <count>
 ```
 
-### imp_control
+#### imp_control
 
 **Only available when RTSP server is enabled, values are reset to default upon reboot.**
 Tune various audio and video parameters supported by IMP.
 
 `cmd imp_control <command> <value>`
-MP_CONTROL
+IMP_CONTROL
 | function name  | Value | Description |
 | ------------- | ------------- | ----------- |
 | __AUDIO__|
