@@ -250,13 +250,17 @@ GO2RTC_LOW_RES_ENABLED="true"
 GO2RTC_LOW_RES_ENABLE_AUDIO="true"
 ```
 
-Supports:
-WebRTC
-HLS
-RTMP
-RTSP
-and more
-libopus & aac audio
+go2rtc supports:
+
+*WebRTC
+*HLS
+*RTMP
+*RTSP [frigate supported]
+*MP4 Streaming
+*Web Torrent
+*and more
+
+*Supported audio: libopus & aac
 
 See [https://github.com/AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc) for details on how to configure.  Config file is located at `/opt/wz_mini/etc/go2rtc.yml`
 
