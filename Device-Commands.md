@@ -63,3 +63,41 @@ Tune various audio and video parameters supported by IMP.
 | tune_dps | 50 to 150 | Set DPC intensity (v2 only) |
 
 tune_dgain: 0 means 1x, 32 means 2x, and so on 
+
+### car_control.sh
+
+Control the wyze car using the command line
+
+```
+car_control.sh
+=== CAR CONTROL over COMMAND LINE! ===
+CAR: car_control.sh
+CAR: car_control.sh constant
+CAR: car_control.sh constant low_speed
+CAR: car_control.sh low_speed
+CAR: w: forward 
+CAR: d: reverse
+CAR: a: turn wheel left
+CAR: d: turn wheel right
+CAR: q: forward left
+CAR: e: forward right
+CAR: z: reverse left
+CAR: c: reverse right
+CAR: x: all stop
+CAR: h: headlight on/off
+CAR: j: irled on/off
+CAR: b: honk
+
+CAR: 1: quit ASAP!
+```
+
+### spotlight_ctl.sh
+
+Control the camera spotlight add-on using the command line
+
+```
+spotlight_ctl.sh 
+usage: spotlight_ctl on_high
+usage: spotlight_ctl on_low
+usage: spotlight_ctl off
+```
