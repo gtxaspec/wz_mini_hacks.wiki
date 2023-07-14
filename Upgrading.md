@@ -1,4 +1,4 @@
-### Upgrade wz_mini over the air:
+### Upgrade wz_mini over the air
 
 `upgrade-run.sh`
 
