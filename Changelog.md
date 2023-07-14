@@ -1,3 +1,4 @@
+* 07-13-23:  Updated README, updated wiki, updated ffmpeg build with musl and cpu optimizations.
 * 07-12-23:  Fixed RTSP urls for v2 camera's in web config, set config modification in web server to read-only, set lib-opus as default in go2rtc config
 * 07-11-23:  Support 30fps. Add new go2rtc server support for rtsp/hls/webrtc/etc. go2rtc fixed audio in tinycam app. Make video parameters, bitrate, rcmode, and fps independent of rtsp server settings.  fixed various init scripts.  Recommend to start from a fresh install.
 * 06-28-23:  Add basic auth to web server portal, clarify v2/panv1 setup instructions, http/1.1 RFC7230 compliance
