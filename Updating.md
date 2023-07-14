@@ -1,4 +1,4 @@
-### Upgrade wz_mini over the air
+### OTA Updates
 
 `upgrade-run.sh`
 
