@@ -315,6 +315,8 @@ RTMP_STREAM_FACEBOOK_KEY=""
 
 Live stream DIRECTLY from the camera's local RTSP server to: `youtube` / `twitch` / `facebook` live.  Audio must be enabled in the RTSP section of the configuration for this to work.  
 
+Edit the ingest URLs and additional parameters in the `/opt/wz_mini/bin/rtmp-stream.sh` script.
+
 ---
 
 ### Disable Night Vision FPS Drop
