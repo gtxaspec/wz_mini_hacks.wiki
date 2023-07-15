@@ -200,9 +200,12 @@ VIDEO_1 = 360p stream
 
 ---
 
-### RTSP streaming
+### v4l2rtspserver
 
-The RTSP server supports up to two video streams provided by the camera, 1080p/360p (1296p/480p for the DB3 [DoorBell3]).  You can choose to enable a single stream of your choice (HI or LOW), or both.  Audio is also available.  If you do not have `RTSP_AUTH_DISABLE="true"` **MAKE SURE TO SET** your login credentials!
+v4l2rtspserver supports the two video streams provided by the camera, 1080p/360p (1296p/480p for the DB3 [Door Bell]).  
+
+You can choose to enable a single stream of your choice (HI or LOW), or both.  Audio is also available.  If you do not have `RTSP_AUTH_DISABLE="true"` **MAKE SURE TO SET** your login credentials!
+
 #### NOTES
 - V2 and V3 endpoints are not the same!
 
@@ -240,7 +243,9 @@ Huge credit to @mnakada for his libcallback library: [https://github.com/mnakada
 
 ### go2rtc streaming server
 
-Included go2rtc streaming server by @AlexxIT.  Thank You!
+This is the preferred rtsp server.
+
+go2rtc streaming server by @AlexxIT.  Thank You!
 
 ```
 GO2RTC_SERVER_ENABLED="true"
@@ -252,13 +257,14 @@ GO2RTC_LOW_RES_ENABLE_AUDIO="true"
 
 go2rtc supports:
 
-*WebRTC  
-*HLS  
-*RTMP  
-*RTSP [frigate supported]  
-*MP4 Streaming  
-*Web Torrent  
-*and more  
+* WebRTC  
+* HLS  
+* RTMP  
+* RTSP [frigate supported]  
+* MP4 Streaming  
+* Web Torrent  
+* Password Authentication  
+* and more  
 
 *Supported audio: libopus & aac
 
