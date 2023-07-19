@@ -8,5 +8,7 @@ Wyze Cam Floodlight | WYZE_CAKP2JFUS | any up to 4.36.1.139 | [1]
 Wyze Cam Pan | WYZECP1_JEF | Latest firmware OK
 Wyze Cam Pan v2 | HL_PAN2 | TBD
 Wyze Cam Pan v3 | HL_PAN3 | N/A
+Doorbell Camera | WYZEDB3 | Latest firmware OK | [2]
 
 [1] Any versions beyond 4.36.1.139 will not support `libcallback` functions, e.g. rtsp video streaming, any `cmd` functions, etc.
+[2] Needs to be installed manually, requires opening camera and using eeprom flasher, details coming soon.
