@@ -40,3 +40,7 @@
 
 ## Removal
 1.  Delete the files you copied to the memory card, or remove the memory card all together.  The next time you boot the camera, you will return to stock firmware.
+
+##WYZEDB3
+
+Installation requires eeprom flasher.  details coming soon.
