@@ -1,4 +1,4 @@
-# Video Streaming Endpoints
+# V4L2 Device Endpoints
 
 Camera | 1080p Endpoint | 360p Endpoint
 -- | -- | --
