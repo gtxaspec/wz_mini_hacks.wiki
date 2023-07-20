@@ -1,7 +1,7 @@
 # Video Streaming Endpoints
 
-Camera | Model | 1080p Endpoint | 360p Endpoint
--- | -- | -- | --
+Camera | 1080p Endpoint | 360p Endpoint
+-- | -- | --
 Wyze Cam V2 | /dev/video6 | /dev/video7
 Wyze Cam V3 | /dev/video1 | /dev/video2
 Wyze Cam Floodlight | /dev/video1 | /dev/video2
