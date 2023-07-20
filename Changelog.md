@@ -1,3 +1,4 @@
+* 07-19-23:  update go2rtc to master version, replace socat with ser2net server for remote accessories, fix setting FPS in config, fix usb direct, add set mac address for usb ethernet adapters, cloud config backups now visible on sd card root.
 * 07-13-23:  Updated README, updated wiki, updated ffmpeg build with musl and cpu optimizations.
   * FFMPEG: buildroot-2023.02.2 musl version
 * 07-12-23:  Fixed RTSP urls for v2 camera's in web config, set config modification in web server to read-only, set lib-opus as default in go2rtc config
