@@ -1,0 +1,1 @@
+* WebRTC not working with USB/Ethernet connections? Set the MAC to whatever wlan0 is.
