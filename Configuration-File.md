@@ -204,6 +204,8 @@ T31: 0=FIXQP, 1=CBR, 2=VBR, 4=CAPPED VBR, 8=CAPPED QUALITY.  (**Currently only 2
 
 ### v4l2rtspserver
 
+(NOTE: Don't enable both v4l2rtspserver and go2rtc.  Only one can be enabled at a time.)
+
 v4l2rtspserver supports the two video streams provided by the camera, 1080p/360p (1296p/480p for the DB3 [Door Bell]).  
 
 You can choose to enable a single stream of your choice (HI or LOW), or both.  Audio is also available.  If you do not have `RTSP_AUTH_DISABLE="true"` **MAKE SURE TO SET** your login credentials!
@@ -245,7 +247,7 @@ Huge credit to @mnakada for his libcallback library: [https://github.com/mnakada
 
 ### go2rtc streaming server
 
-This is the preferred rtsp server.
+This is the preferred rtsp server. (NOTE: Don't enable both v4l2rtspserver and go2rtc.  Only one can be enabled at a time.)
 
 go2rtc streaming server by @AlexxIT.  Thank You!
 
