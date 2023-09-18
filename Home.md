@@ -49,7 +49,8 @@ Using this project can potentially expose your device to the open internet depen
 * Cat ( for emotional support during setup )
 * Computer
 * 256MB or larger Micro-SD Card is required!
-* Higher class Micro-SD cards will ensure better performance
+* Higher class Micro-SD cards will ensure better performance  
+* NOTE: _**The typical configuration uses swap ( virtual memory ) storage on the micro-sd card, which depending on usage may lead to premature failure of poor quality or older micro-sd cards.  You may disable swap in the `wz_mini.conf` file, which may effect performance since memory is extremely limited on these embedded systems.**_
 
 ## Setup / Configuration / Installation
 
