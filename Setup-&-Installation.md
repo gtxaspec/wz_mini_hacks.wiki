@@ -1,3 +1,7 @@
+**If you are interested in RTSP features, ensure you are on a supported firmware release before proceeding:**  
+  
+[Wiki - Firmware Support](https://github.com/gtxaspec/wz_mini_hacks/wiki/Firmware-Support)
+
 ## Setup v3/PANv2
 
 1. git clone the repo or download the repo zip
