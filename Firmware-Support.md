@@ -10,7 +10,7 @@ Wyze Cam Pan v2 | HL_PAN2 | any up to 4.49.1.47
 Wyze Cam Pan v3 | HL_PAN3 | N/A
 Doorbell Camera | WYZEDB3 | Latest firmware OK | [2]
 
-[1] Firmware versions beyond 4.36.9.139 support rooting the device (ex. root shell, sshd).  No `libcallback` functions, e.g. rtsp video streaming, any `cmd` functions, etc. are supported on newer versions.  
+[1] Firmware versions beyond 4.36.9.139 support rooting the device (ex. root shell, sshd).  No `libcallback` functions, e.g. rtsp video streaming, any `cmd` functions, etc. will work.  
 
 [2] Needs to be installed manually, requires opening camera and using eeprom flasher, details coming soon.
 
