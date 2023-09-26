@@ -1,6 +1,8 @@
 # go2rtc
 Full documentation:[https://github.com/AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc)
 
+go2rtc supports RTSP, WebRTC, HomeKit, FFmpeg, RTMP, and more! See [[Streaming Configuration|Configuration-File#go2rtc-streaming-server]] for wz_mini specific configuration information. 
+
 #### Quick go2rtc RTSP Info:
 
 Access the UI via http://<ip_address>:1984/
