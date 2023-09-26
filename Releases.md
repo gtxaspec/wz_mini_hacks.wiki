@@ -1,6 +1,7 @@
 ### Outstanding Issues
-- fill
-
+  1. PAN v2:
+     -  Tilt (Vertical) only works at motor speed 9
+ 
 ### Changelog
 
 * 09-17-23: go2rtc: update to latest master version, compress binary with upx.
