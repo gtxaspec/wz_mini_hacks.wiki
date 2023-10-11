@@ -2,14 +2,14 @@
   
 [Wiki - Firmware Support](https://github.com/gtxaspec/wz_mini_hacks/wiki/Firmware-Support)
 
-## Setup v3/PANv2
+## Setup Cam V3/Pan V2
 
 1. git clone the repo or download the repo zip
 2. perform a fresh format on your micro-sd card, using fat-32 ( this is a hard requirement, the bootloader does not support ex-fat or ext, and thus will not load wz_mini ), DOS partition map type, volume name does not matter.
 3. copy all the files inside of SD_ROOT to your micro sd card
 4. __SSH is enabled, but is secured using public key authentication for security.  Edit the file ```wz_mini/etc/ssh/authorized_keys``` and enter your public key here.  If you need a simple guide, [how to use public key authentication](https://averagelinuxuser.com/how-to-use-public-key-authentication/)__
 
-## Installation v3/PANv2
+## Installation Cam V3/Pan V2
 
 1. Turn off the camera
 2. Insert the micro sd memory card into the cameraInstallation & Setup
@@ -17,7 +17,7 @@
 4. The camera will proceed to boot, then you may connect via the IP address of your device using SSH, port 22.  The username is root.  It may take a few minutes for the device to finish booting and connect to Wi-Fi, then launch the SSH server.  Be patient.
 5. You may also login via the serial console, password is WYom2020
 
-## Setup v2/PanV1
+## Setup Cam V2 / Pan V1
 
 1. `git clone` the repo or download the repo zip and unzip
 2. Open a terminal and `cd` into the `v2_install` folder
@@ -33,7 +33,7 @@
 7. Copy the generated `demo.bin` to root of your microSD card
 8. __SSH is enabled, but is secured using public key authentication for security.  Edit the file ```wz_mini/etc/ssh/authorized_keys``` and enter your public key here.  If you need a simple guide, [how to use public key authentication](https://averagelinuxuser.com/how-to-use-public-key-authentication/)__
 
-## Installation v2/PanV1
+## Installation V2 / Pan V1
 
 1. Insert the micro sd memory card into the camera
 2. Hold down reset button while powering unit on.  This is the standard manual firmware restore procedure.
