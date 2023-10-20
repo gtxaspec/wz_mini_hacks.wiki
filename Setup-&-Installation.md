@@ -5,7 +5,7 @@
 ## Setup Cam V3/Pan V2
 
 1. git clone the repo or download the repo zip
-2. perform a fresh format on your micro-sd card, using fat-32 ( this is a hard requirement, the bootloader does not support ex-fat or ext, and thus will not load wz_mini ), DOS partition map type, volume name does not matter.
+2. perform a fresh format on your micro-sd card, using fat-32 ( this is a hard requirement, the bootloader does not support ex-fat or ext, and thus will not load wz_mini ), DOS partition map type, volume name does not matter, **a GPT partition table will NOT work.**
 3. copy all the files inside of SD_ROOT to your micro sd card
 4. __SSH is enabled, but is secured using public key authentication for security.  Edit the file ```wz_mini/etc/ssh/authorized_keys``` and enter your public key here.  If you need a simple guide, [how to use public key authentication](https://averagelinuxuser.com/how-to-use-public-key-authentication/)__
 
@@ -25,7 +25,7 @@
    - Debian: `sudo apt install u-boot-tools`
 4. Perform a fresh format on your microSD card, using FAT32 filesystem
    - This is a hard requirement, the bootloader does not support exFAT or ext, and thus will not load wz_mini
-   - DOS partition map type and volume name does not matter
+   - DOS partition map type and volume name does not matter, **a GPT partition table will NOT work.**
 5. Run `compile_image.sh` using linux, wait for the script to finish.
    - PANv1: Run `compile_image.sh pan` using linux, wait for the script to finish.
    - In the event that the script complains about missing wget URL, you will have to manually download the [latest/relevant firmware from Wyze](https://support.wyze.com/hc/en-us/articles/360024852172-Release-Notes-Firmware) and rename "demo.zip" in the `v2_install` folder
