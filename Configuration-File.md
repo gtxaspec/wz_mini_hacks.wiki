@@ -64,6 +64,8 @@ If you happen to have a CDC Ethernet product that uses that specific PCI ID, ple
 
 The next time you boot your camera, make sure your USB Ethernet Adapter is connected to the camera and ethernet. The camera has to be setup initially with Wi-Fi for this to work.  After setup, Wi-Fi is no longer needed, as long as you are using the USB Ethernet Adapter.  Note that using USB Ethernet disables the onboard Wi-Fi.
 
+**NOTE: The micro USB port on the Cam V2 is power only.  You will need to use an Ethernet adapter that uses a full size USB A connector.**
+
 ---
 
 ### Network Interface Bonding
