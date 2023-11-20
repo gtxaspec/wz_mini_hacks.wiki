@@ -1,3 +1,4 @@
+* 11-20-23: go2rtc: update to 1.8.4 release version
 * 09-17-23: go2rtc: update to latest master version, compress binary with upx.
 * 07-19-23: go2rtc: update to master version, enhance audio performance using pcm s16le audio, disable libopus audio in go2rtc.yml, replace socat with ser2net server for remote accessories, fix setting FPS in config, fix usb direct, add set mac address for usb ethernet adapters, cloud config backups now visible on sd card root.
 * 07-13-23: Updated README, updated wiki, updated ffmpeg build with musl and cpu optimizations.
