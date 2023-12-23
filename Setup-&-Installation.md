@@ -1,50 +1,44 @@
-**If you are interested in RTSP features, ensure you are on a supported firmware release before proceeding:**  
-  
-[Wiki - Firmware Support](https://github.com/gtxaspec/wz_mini_hacks/wiki/Firmware-Support)
+**Getting Started with RTSP on Supported Firmware:**
 
-## Setup Cam V3/Pan V2
+Before you begin, make sure your firmware supports RTSP features. Check the firmware compatibility on our [Firmware Support Wiki](https://github.com/gtxaspec/wz_mini_hacks/wiki/Firmware-Support).
 
-1. git clone the repo or download the repo zip
-2. perform a fresh format on your micro-sd card, using fat-32 ( this is a hard requirement, the bootloader does not support ex-fat or ext, and thus will not load wz_mini ), DOS partition map type, volume name does not matter, **a GPT partition table will NOT work.**
-3. copy all the files inside of SD_ROOT to your micro sd card
-4. __SSH is enabled, but is secured using public key authentication for security.  Edit the file ```wz_mini/etc/ssh/authorized_keys``` and enter your public key here.  If you need a simple guide, [how to use public key authentication](https://averagelinuxuser.com/how-to-use-public-key-authentication/)__
+## Setting Up Your Cam V3/Pan V2
 
-## Installation Cam V3/Pan V2
+1. **Get the Software**: Download the software by cloning the repository or downloading the zip file.
+2. **Prepare Your MicroSD Card**: Use a microSD card and format it to FAT32. This step is essential because the camera's bootloader can't read other formats like exFAT or ext. Make sure to use a DOS partition map; GPT won't work.
+3. **Copy Files to SD Card**: Transfer all files from the 'SD_ROOT' folder in the software to your microSD card.
+4. **Configure SSH for Security**: SSH is turned on, but it requires a public key for secure access. Add your public key to the `wz_mini/etc/ssh/authorized_keys` file. Need help? Here’s a [guide on using public key authentication](https://averagelinuxuser.com/how-to-use-public-key-authentication/).
 
-1. Turn off the camera
-2. Insert the micro sd memory card into the cameraInstallation & Setup
-3. Turn on the camera
-4. The camera will proceed to boot, then you may connect via the IP address of your device using SSH, port 22.  The username is root.  It may take a few minutes for the device to finish booting and connect to Wi-Fi, then launch the SSH server.  Be patient.
-5. You may also login via the serial console, password is WYom2020
+## Installing the Software on Cam V3/Pan V2
 
-## Setup Cam V2 / Pan V1
+1. **Turn Off the Camera**: Make sure your camera is powered off.
+2. **Insert the SD Card**: Place the prepared microSD card into the camera.
+3. **Power On and Wait**: Turn on the camera. It will take a few minutes to boot up and connect to Wi-Fi. Once ready, you can access the device using SSH (port 22, username: root).
+4. **Alternative Access**: You can also log in using the serial console (password: WYom2020).
 
-1. `git clone` the repo or download the repo zip and unzip
-2. Open a terminal and `cd` into the `v2_install` folder
-3. Ensure you have u-boot build tools installed
-   - Debian: `sudo apt install u-boot-tools`
-4. Perform a fresh format on your microSD card, using FAT32 filesystem
-   - This is a hard requirement, the bootloader does not support exFAT or ext, and thus will not load wz_mini
-   - DOS partition map type and volume name does not matter, **a GPT partition table will NOT work.**
-5. Run `compile_image.sh` using linux, wait for the script to finish.
-   - PANv1: Run `compile_image.sh pan` using linux, wait for the script to finish.
-   - In the event that the script complains about missing wget URL, you will have to manually download the [latest/relevant firmware from Wyze](https://support.wyze.com/hc/en-us/articles/360024852172-Release-Notes-Firmware) and rename "demo.zip" in the `v2_install` folder
-6. After the script completes, copy all the files inside of SD_ROOT to your micro sd card
-7. Copy the generated `demo.bin` to root of your microSD card
-8. __SSH is enabled, but is secured using public key authentication for security.  Edit the file ```wz_mini/etc/ssh/authorized_keys``` and enter your public key here.  If you need a simple guide, [how to use public key authentication](https://averagelinuxuser.com/how-to-use-public-key-authentication/)__
+## Setting Up Cam V2 / Pan V1
 
-## Installation V2 / Pan V1
+1. **Download Software**: Clone the repository or download and unzip the repo file.
+2. **Navigate to Installation Directory**: Use a terminal to go to the `v2_install` directory.
+3. **Install Necessary Tools**: Make sure you have u-boot build tools (for Debian: `sudo apt install u-boot-tools`).
+4. **Prepare Your SD Card**: Format your microSD card to FAT32. Other formats won't work with the bootloader. Use a DOS partition map.
+5. **Run Installation Script**: Execute `compile_image.sh` in Linux. If you have a Pan V1, run `compile_image.sh pan`. If you get an error about a missing firmware file, download the required firmware from [Wyze's website](https://support.wyze.com/hc/en-us/articles/360024852172-Release-Notes-Firmware) and name it "demo.zip" in the `v2_install` folder.
+6. **Transfer Files to SD Card**: Move all files from SD_ROOT and the generated `demo.bin` to your microSD card.
+7. **Set Up SSH Security**: SSH is enabled but requires a public key for access. Edit `wz_mini/etc/ssh/authorized_keys` to include your public key. For assistance, check this [public key authentication guide](https://averagelinuxuser.com/how-to-use-public-key-authentication/).
 
-1. Insert the micro sd memory card into the camera
-2. Hold down reset button while powering unit on.  This is the standard manual firmware restore procedure.
-3. Wait for camera to flash the latest modified firmware, and reboot, do not remove the micro sd card.
-4. The camera will proceed to boot, then you may connect via the IP address of your device using SSH, port 22.  The username is root.  It may take a few minutes for the device to finish booting and connect to Wi-Fi, then launch the SSH server.  **Be patient.**  *You should hear audio prompts from the camera once it has booted successfully.*
-5. If you have a car, you will now need to convert the camera to the car firmware.  Use the car app to do this.  After the conversion is complete, wz_mini remains active.
-5. You may also login via the serial console, password is WYom2020
+## Installing on V2 / Pan V1
 
-## Removal
-1.  Delete the files you copied to the memory card, or remove the memory card all together.  The next time you boot the camera, you will return to stock firmware.
+1. **Insert SD Card**: Place the microSD card into the camera.
+2. **Reset and Power On**: Hold the reset button while turning on the camera. This starts the manual firmware restoration process.
+3. **Wait for Installation**: Let the camera flash the new firmware and reboot. Keep the SD card inserted.
+4. **Connect to the Camera**: Once booted, access your camera using SSH (port 22, username: root). The device might take a few minutes to boot and connect to Wi-Fi.
+5. **For Car Firmware**: If you're using car firmware, use the car app to convert the camera after installation. wz_mini remains active post-conversion.
+6. **Serial Console Access**: You can also log in using the serial console (password: WYom2020).
 
-## WYZEDB3
+## Removing the Software
 
-Installation requires eeprom flasher.  details coming soon.
+To revert to the stock firmware, delete the files from the memory card or remove the card. The camera will return to its original state on the next boot.
+
+## WYZEDB3 Camera
+
+For installing on a WYZEDB3 camera, an EEPROM flasher is required, so we currently don't offer support for it in wz_mini.  Consider using OpenIPC on the WYZEDB3 instead.
