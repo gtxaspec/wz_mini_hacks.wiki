@@ -13,7 +13,7 @@ Using this project can potentially expose your device to the open internet depen
 
 * No hardware modifications needed to the device!
 * Easy uninstall, just remove files from micro-sd card, or don't use a micro-sd card at all!
-* Compatability is not guaranteed with really old firmware versions!
+* Compatibility is not guaranteed with really old firmware versions!
 * Update to the latest stable or beta firmware, this mod should still work! (most features!)
 * Block remote or app initiated firmware updates
 * DNS Spoofing or Telnet mod are *not* required prior to installation
@@ -69,7 +69,7 @@ Using this project can potentially expose your device to the open internet depen
 
 ---
 
-## Latest Updates
+## Latest UpdatesCompatability
 
 * 07-13-23:  Updated README, updated wiki, updated ffmpeg build with musl and cpu optimizations.
   * FFMPEG: buildroot-2023.02.2 musl version
