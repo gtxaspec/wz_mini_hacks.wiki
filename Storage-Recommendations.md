@@ -1,8 +1,8 @@
-### Recommended Storage Accessories for Wyze Cameras
+### Recommended Storage Accessories for wz_mini
 
 #### The Importance of Choosing the Right Storage Accessory
 
-When it comes to enhancing the capabilities of your Wyze camera, selecting the right storage accessory is crucial. Wyze cameras offer the flexibility of recording and storing data in various ways, but the choice of storage medium can significantly impact the camera's performance and reliability.
+Selecting the right storage accessory is crucial. Wz_mini offers your device the flexibility of recording and storing data in various ways, but the choice of storage medium can significantly impact the camera's performance and reliability.
 
 #### Why Quality Matters for Micro SD Cards
 
@@ -18,7 +18,7 @@ Micro SD cards are a popular choice for Wyze camera users due to their convenien
 
 While micro SD cards are a convenient option, there are other storage methods that can offer greater reliability and capacity:
 
-1. **USB Storage (Flash Drives)**: Using a USB flash drive as an external storage option for your Wyze camera can be more reliable. USB drives generally have a higher capacity and are less prone to failure compared to micro SD cards. They are ideal for users who require extended recording times or higher video quality settings.
+1. **USB Storage (Flash Drives)**: Using a USB flash drive as an external storage option with wz_mini can be more reliable. USB drives generally have a higher capacity and are less prone to failure compared to micro SD cards. They are ideal for users who require extended recording times or higher video quality settings.
 
 2. **Network Storage**: For those who need even more storage capacity and reliability, network storage solutions like Network Attached Storage (NAS) are excellent options. Storing your video footage on a NAS or through network-mounted storage ensures that your data is not only safe but also accessible from multiple devices. Network storage can also provide redundancy through RAID configurations, further protecting your data.
 
