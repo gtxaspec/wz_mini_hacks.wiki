@@ -8,7 +8,7 @@ When it comes to enhancing the capabilities of your Wyze camera, selecting the r
 
 Micro SD cards are a popular choice for Wyze camera users due to their convenience and affordability. However, it's important to invest in a high-quality micro SD card for several reasons:
 
-1. **Frequent Writes**: wz_mini utilizes the micro SD card not just for storing videos but also as virtual memory. This results in frequent read and write operations, which can wear out lower-quality cards faster.
+1. **Frequent Writes**: wz_mini utilizes the micro SD card not just for storing videos but also as **virtual memory**. This results in frequent read and write operations, which can wear out lower-quality cards faster.
 
 2. **Durability and Reliability**: High-quality micro SD cards are built to withstand a large number of write cycles. They are also more likely to maintain data integrity over time, reducing the risk of losing important footage due to card failure.
 
