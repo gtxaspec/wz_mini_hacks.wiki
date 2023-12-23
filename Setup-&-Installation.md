@@ -38,7 +38,3 @@ Before you begin, make sure your firmware supports RTSP features. Check the firm
 ## Removing the Software
 
 To revert to the stock firmware, delete the files from the memory card or remove the card. The camera will return to its original state on the next boot.
-
-## WYZEDB3 Camera
-
-For installing on a WYZEDB3 camera, an EEPROM flasher is required, so we currently don't offer support for it in wz_mini.  Consider using OpenIPC on the WYZEDB3 instead.
