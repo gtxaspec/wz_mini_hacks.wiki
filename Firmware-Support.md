@@ -1,17 +1,17 @@
-The following firmware versions are supported:
+### Firmware Compatibility for Wyze Cameras:
 
-Camera | Model | Supported Firmware version | Notes
--- | -- | -- | --
-Wyze Cam V2 | WYZEC1-JZ | Latest firmware OK | [3]
-Wyze Cam V3 | WYZE_CAKP2JFUS | any up to 4.36.9.139 | [1]
-Wyze Cam Floodlight | WYZE_CAKP2JFUS | any up to 4.36.9.139 | [1]
-Wyze Cam Pan | WYZECP1_JEF | Latest firmware OK | [3]
-Wyze Cam Pan v2 | HL_PAN2 | any up to 4.49.1.47
-Wyze Cam Pan v3 | HL_PAN3 | N/A
-Doorbell Camera | WYZEDB3 | Latest firmware OK | [2]
+Below is a table showing the firmware versions that are compatible with different Wyze camera models, along with specific notes for each:
 
-[1] Firmware versions beyond 4.36.9.139 support rooting the device (ex. root shell, sshd).  No `libcallback` functions, no rtsp video streaming, nor any `cmd` functions, etc. will work.  
+| Camera Model          | Model ID        | Supported Firmware Version | Notes |
+|-----------------------|-----------------|----------------------------|-------|
+| Wyze Cam V2           | WYZEC1-JZ       | Latest firmware            | Note [2] |
+| Wyze Cam V3           | WYZE_CAKP2JFUS  | Up to 4.36.9.139           | Note [1] |
+| Wyze Cam Floodlight   | WYZE_CAKP2JFUS  | Up to 4.36.9.139           | Note [1] |
+| Wyze Cam Pan          | WYZECP1_JEF     | Latest firmware            | Note [2] |
+| Wyze Cam Pan v2       | HL_PAN2         | Up to 4.49.1.47            | - |
 
-[2] Needs to be installed manually, requires opening camera and using eeprom flasher, details coming soon.
+#### Notes:
+1. **Firmware 4.36.9.139 and Earlier for V3 and Floodlight**: These versions support rooting the device, which includes access to a root shell and SSHD. However, functionalities like `libcallback` features, RTSP video streaming, and `cmd` commands are all **not** available.
+2. **Latest Firmware for V2 and Pan**: Firmware versions beyond 4.9.8.1002/4.10.8.1002 are compatible but do not support audio via RTSP streaming. Resolution for this issue is pending in fixes #347.
 
-[3] Any version beyond 4.9.8.1002/4.10.8.1002 will work without audio via rtsp streaming. Pending fixes #347
+Keep in mind that firmware updates can change compatibility. It's good practice to generally check often for the latest information and guidance before proceeding with any modifications or installations.
