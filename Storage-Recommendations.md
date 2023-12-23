@@ -28,6 +28,6 @@ When selecting a micro SD card, opt for well-known brands with a proven track re
 
 For USB storage, choose reputable brands. For network storage, ensure your NAS is compatible with your network's speed and uses SMB or NFS as network protocols.
 
-#### Conclusion
+#### Why
 
 Choosing the right storage accessory for your wz_mini enabled camera is pivotal for ensuring smooth operation and longevity. While high-quality micro SD cards can serve well for most purposes, consider USB or network storage for their added benefits in terms of capacity, reliability, and data safety. Remember, investing in good storage today can save you from data loss and additional costs in the future.
