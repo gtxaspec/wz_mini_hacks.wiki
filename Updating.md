@@ -1,18 +1,24 @@
-### OTA Updates
+### Over-the-Air (OTA) Updates for Wyze Cameras
 
-`upgrade-run.sh`
+#### Upgrading with `upgrade-run.sh`
 
+To upgrade your Wyze camera's firmware over the air, use the `upgrade-run.sh` command in the camera's shell.
 
-Running this command in the shell will upgrade wz_mini over the air.  
+Before you start:
+- Ensure that there's at least 300MB of free space on your memory card.
 
-__Make sure you have at least 300MB space available on your memory card before upgrading.__
+What happens during the upgrade:
+1. The command backs up important files, including:
+   - The `wz_mini.conf` configuration file.
+   - Any custom files in `wz_mini/etc/configs`.
+   - SSH keys.
+   - Wireguard configurations.
+2. The script then downloads the latest master version of wz_mini to your device.
+3. The camera reboots into upgrade mode.
+4. The script performs the firmware upgrade.
+5. After the upgrade, the camera reboots to the updated system.
 
-It will backup `wz_mini.conf`, any files stored in `wz_mini/etc/configs`, ssh keys, and wireguard configs.  The command downloads the latest master version to the device, extract it, reboot into upgrade mode, perform the upgrade, then reboot to the updated system.
+If there are differences between your current `wz_mini.conf` and the new version, the script keeps your existing configuration intact.
 
-If there are any line differences between the old `wz_mini.conf` and the new release, the script will preserve the current config in place.  
-
-The latest version of the config file is always located on the system, at `/opt/wz_mini/etc/wz_mini.conf.dist` after upgrading.
-
-### Manual Updates
-
-TBD
+After the upgrade:
+- The latest configuration file (`wz_mini.conf.dist`) is always available in `/opt/wz_mini/etc/wz_mini.conf.dist`.
