@@ -2,7 +2,7 @@
 
 #### The Importance of Choosing the Right Storage Accessory
 
-Selecting the right storage accessory is crucial. Wz_mini offers your device the flexibility of recording and storing data in various ways, but the choice of storage medium can significantly impact the camera's performance and reliability.
+Selecting the right storage accessory is crucial. wz_mini offers your device the flexibility of recording and storing data in various ways, but the choice of storage medium can significantly impact the camera's performance and reliability.
 
 #### Why Quality Matters for Micro SD Cards
 
