@@ -12,7 +12,7 @@ Micro SD cards are a popular choice for Wyze camera users due to their convenien
 
 2. **Durability and Reliability**: High-quality micro SD cards are built to withstand a large number of write cycles. They are also more likely to maintain data integrity over time, reducing the risk of losing important footage due to card failure.
 
-3. **Performance**: Better quality cards often have faster read and write speeds, which means quicker saving of video files and smoother playback.
+3. **Performance**: Better quality cards often have faster read and write speeds, which means quicker transfer of video files and smoother playback.
 
 #### Alternatives to Micro SD Cards
 
