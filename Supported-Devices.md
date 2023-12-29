@@ -13,5 +13,5 @@ Wyze Doorbell V2 | HL_DB2 | Not Supported [3]
 
 [1] Floodlight control supported in upcoming release  
 [2] Vertical Tilt only works at speed 9  
-[3] Device has secure boot enabled on the CPU/SOC.  Currently, this can not be disabled without replacing the chip.
+[3] Device has secure boot enabled on the CPU/SOC.  Currently, this can not be disabled without replacing the chip.  
 [4] WYZEDB3 requires hardware access to the flash chip via an EEPROM programmer.  
