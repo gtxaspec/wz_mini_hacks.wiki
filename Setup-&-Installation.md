@@ -1,8 +1,6 @@
 **Getting Started on Supported Firmware:**
 
-Before you begin, make sure your device is running a supported firmware version:
-
-Check the firmware compatibility on our [Firmware Support Wiki](https://github.com/gtxaspec/wz_mini_hacks/wiki/Firmware-Support).
+Before you begin, make sure your device is running a supported firmware version, check the firmware compatibility on our [Firmware Support Wiki](https://github.com/gtxaspec/wz_mini_hacks/wiki/Firmware-Support).
 
 ## Setting Up Your Cam V3/Pan V2
 
