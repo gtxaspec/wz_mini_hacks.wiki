@@ -14,4 +14,6 @@ Below is a table showing the firmware versions that are compatible with differen
 1. **Firmware 4.36.9.139 and Earlier for V3 and Floodlight**: These versions support rooting the device, which includes access to a root shell and SSHD. However, functionalities like `libcallback` features, RTSP video streaming, and `cmd` commands are all **not** available.
 2. **Latest Firmware for V2 and Pan**: Firmware versions beyond 4.9.8.1002/4.10.8.1002 are compatible but do not support audio via RTSP streaming. Resolution for this issue is pending in fixes #347.
 
-Keep in mind that firmware updates can change compatibility. It's good practice to generally check often for the latest information and guidance before proceeding with any modifications or installations.
+Firmware may generally be downgraded, regardless of the firmware the device ships with.  
+
+Keep in mind that firmware updates can change compatibility. It's good practice to generally check back often for the latest information and guidance before proceeding with any modifications or installations.
