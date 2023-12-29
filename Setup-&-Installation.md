@@ -1,4 +1,4 @@
-**Getting Started with RTSP on Supported Firmware:**
+**Getting Started on Supported Firmware:**
 
 Before you begin, make sure your device is running a supported firmware version:
 
