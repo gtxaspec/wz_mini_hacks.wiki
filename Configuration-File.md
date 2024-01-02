@@ -201,7 +201,7 @@ VIDEO_1 = 360p stream
 - `ENC_PARAMETER` accepts numbers only:  
 T20: 1=CBR, 2=VBR, 3=SMART, 4=FIXQP (**Currently only 1, 2, and 3 are working**)   
 T31: 0=FIXQP, 1=CBR, 2=VBR, 4=CAPPED VBR, 8=CAPPED QUALITY.  (**Currently only 2, 4, and 8 are working**)  
-- These settings apply to the video streams displayed in the app, and to RTSP streams.
+- These settings apply to the video streams displayed in the app, and to RTSP streams, which includes v4l2rtspserver and go2rtc
 ---
 
 ### v4l2rtspserver  
