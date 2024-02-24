@@ -444,3 +444,11 @@ Normally, the firmware will restart the network interface periodically when it i
 Feature supported on:
 * Wyze Cam v3 firmware: 4.36.9.139, 4.61.0.1
 * Wyze Cam v2 firmware: 4.9.8.1002
+
+---
+
+### File Server
+```
+ENABLE_FILESERVER="false"
+```
+Enable the dufs fileserver, see [Transferring Files](https://github.com/gtxaspec/wz_mini_hacks/wiki/Transferring-files)
