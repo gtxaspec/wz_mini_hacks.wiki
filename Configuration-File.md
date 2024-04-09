@@ -407,7 +407,7 @@ Similar to the RTSP default password, if you don't set the password, the passwor
 If you do not want to have an authentication prompt for the local webserver, set WEB_SERVER_AUTH to false.
 
 ```
-WEB_SERVER_OPTIONS="cam config car jpeg"`
+WEB_SERVER_OPTIONS="cam config car jpeg"
 ```
 This adds access controls limiting which parts of the web server are exposed. 
  * cam = cam.cgi
